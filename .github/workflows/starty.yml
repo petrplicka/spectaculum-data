@@ -1,0 +1,56 @@
+# Každé 2 hodiny stáhne starty z Launch Library 2, převede je do formátu
+# aplikace a zveřejní verejne/launches.json přes GitHub Pages.
+# Když se seznam startů změní, uloží ho i do repozitáře (historie změn
+# a zároveň „aktivita“, bez které GitHub po 60 dnech plánované běhy vypne).
+
+name: Starty
+
+on:
+  schedule:
+    - cron: '17 */2 * * *' # v 17. minutě každé sudé hodiny (UTC)
+  workflow_dispatch: # ruční spuštění tlačítkem „Run workflow“
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: starty
+  cancel-in-progress: false
+
+jobs:
+  starty:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.nasazeni.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dart-lang/setup-dart@v1
+
+      - name: Stáhnout a převést starty
+        run: |
+          cp verejne/launches.json /tmp/predtim.json 2>/dev/null || echo '{}' > /tmp/predtim.json
+          dart bin/starty.dart verejne/launches.json
+
+      - name: Uložit do repozitáře, když se starty změnily
+        run: |
+          if [ "$(jq -S 'del(.stazeno)' /tmp/predtim.json)" = "$(jq -S 'del(.stazeno)' verejne/launches.json)" ]; then
+            echo "Starty se nezměnily."
+          else
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add verejne/launches.json
+            git commit -m 'Aktualizace startů'
+            git push
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: verejne
+
+      - id: nasazeni
+        uses: actions/deploy-pages@v4
