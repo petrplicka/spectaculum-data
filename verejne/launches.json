@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-06T15:54:03.845097Z",
+ "stazeno": "2026-12-06T22:49:52.613048Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -27,7 +27,7 @@
    "oknoDo": "2026-12-07T15:50:00.000Z",
    "sPosadkou": false,
    "kIss": false,
-   "prvniStupen": "Je to 9. let tohoto prvního stupně. Stupeň se vrátí a přistane nedaleko místa startu."
+   "prvniStupen": "Tento první stupeň už má za sebou 8 letů. Stupeň se vrátí a přistane nedaleko místa startu."
   },
   {
    "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -88,7 +88,7 @@
    "oknoDo": "2026-12-10T15:21:00.000Z",
    "sPosadkou": false,
    "kIss": false,
-   "prvniStupen": "Je to 15. let tohoto prvního stupně. Stupeň se vrátí a přistane nedaleko místa startu."
+   "prvniStupen": "Tento první stupeň už má za sebou 14 letů. Stupeň se vrátí a přistane nedaleko místa startu."
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
