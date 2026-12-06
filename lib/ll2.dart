@@ -219,14 +219,20 @@ Prenos? _prenos(List<dynamic> videa) {
   );
 }
 
+/// „Tento první stupeň už má za sebou 8 letů.“ ([pocet] = kolikrát už letěl).
+/// Dřív „Je to 9. let…“, což se dalo přečíst jako „9 let“ (roků).
+String _uzLetel(int pocet) => switch (pocet) {
+  1 => 'Tento první stupeň už jednou letěl.',
+  < 5 => 'Tento první stupeň už má za sebou $pocet lety.',
+  _ => 'Tento první stupeň už má za sebou $pocet letů.',
+};
+
 String? _prvniStupen(List<dynamic> stupne) {
   final s = stupne.map(_mapa).whereType<_Json>().firstOrNull;
   if (s == null) return null;
   final cislo = s['launcher_flight_number'] as int?;
   final pristani = _mapa(s['landing']);
-  final vety = <String>[
-    if (s['reused'] == true && cislo != null && cislo > 1) 'Je to $cislo. let tohoto prvního stupně.',
-  ];
+  final vety = <String>[if (s['reused'] == true && cislo != null && cislo > 1) _uzLetel(cislo - 1)];
   if (pristani != null && pristani['attempt'] == true) {
     final kde = switch (_mapa(pristani['type'])?['abbrev'] as String?) {
       'ASDS' => 'přistane na plovoucí plošině na moři',

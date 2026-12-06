@@ -42,8 +42,11 @@ enum Presnost {
   pololeti,
   rok;
 
-  /// Čas je známý aspoň na hodinu, má smysl odpočet.
+  /// Čas je známý aspoň na hodinu, má smysl připomínka a kalendář.
   bool get znamyCas => index <= Presnost.hodina.index;
+
+  /// Čas je známý na minutu, má smysl odpočet se sekundami.
+  bool get presnyCas => index <= Presnost.minuta.index;
 
   /// Den je jistý, start patří do kalendáře na konkrétní den.
   bool get znamyDen => index <= Presnost.den.index;
@@ -65,11 +68,29 @@ class Prenos {
   );
 }
 
+/// Uklidí zástupné názvy z Launch Library 2, které se nehodí ukazovat:
+/// „SatNet LEO Group TBD?“ → „SatNet LEO Group“, „USSF-xxx ("TH-4")“ → „USSF (TH-4)“.
+String vycistiNazevMise(String nazev) {
+  var s = nazev
+      .replaceAll(RegExp(r'\(?\bTBD\b\??\)?', caseSensitive: false), '')
+      .replaceAll(RegExp(r'-x{2,}\b', caseSensitive: false), '')
+      .replaceAll(RegExp(r'\b[xX]{3,}\b'), '')
+      .replaceAll('"', '')
+      .replaceAll(RegExp(r'\(\s*\)'), '')
+      .replaceAll(RegExp(r'\s+'), ' ')
+      .trim();
+  if (s.endsWith('-') || s.endsWith(',')) s = s.substring(0, s.length - 1).trim();
+  return s.isEmpty || s.toLowerCase() == 'unknown payload' ? 'neznámý náklad' : s;
+}
+
 class Start {
   final String id;
   final String raketa; // „Falcon 9“
   final String raketaCele; // „Falcon 9 Block 5“
-  final String mise; // „Starlink Group 15-21“
+  final String mise; // „Starlink Group 15-21“, tak jak přišel ze zdroje
+
+  /// Název mise k zobrazení, bez zástupných „TBD“ a „xxx“.
+  String get nazevMise => vycistiNazevMise(mise);
   final DateTime cas; // UTC
   final Presnost presnost;
   final StavStartu stav;
