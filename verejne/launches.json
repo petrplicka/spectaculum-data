@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-06T22:49:52.613048Z",
+ "stazeno": "2026-12-07T08:30:06.835153Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -89,6 +89,23 @@
    "sPosadkou": false,
    "kIss": false,
    "prvniStupen": "Tento první stupeň už má za sebou 14 letů. Stupeň se vrátí a přistane nedaleko místa startu."
+  },
+  {
+   "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+   "raketa": "Dlouhý pochod 4B",
+   "raketaCele": "Dlouhý pochod 4B",
+   "mise": "neznámý náklad",
+   "cas": "2026-12-11T03:10:00.000Z",
+   "presnost": "hodina",
+   "stav": "potvrzeno",
+   "misto": "Tchaj-jüan, Čína",
+   "rampa": "Launch Complex 9",
+   "poskytovatel": "China Aerospace Science and Technology Corporation",
+   "popis": "Details TBD.",
+   "oknoOd": "2026-12-11T03:03:00.000Z",
+   "oknoDo": "2026-12-11T03:31:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
   },
   {
    "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
@@ -563,26 +580,6 @@
    "oknoDo": "2026-12-31T00:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
-  },
-  {
-   "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
-   "raketa": "Dlouhý pochod 12A",
-   "raketaCele": "Dlouhý pochod 12A",
-   "mise": "Flight 2",
-   "cas": "2026-12-31T00:00:00.000Z",
-   "presnost": "rok",
-   "stav": "planovano",
-   "misto": "Ťiou-čchüan, Čína",
-   "rampa": "Long March 12 series Pad",
-   "poskytovatel": "China Aerospace Science and Technology Corporation",
-   "typMise": "zkušební let",
-   "draha": "nízká oběžná dráha",
-   "popis": "Second test launch of CASC/SAST’s Long March 12A rocket. Payload identities are TBD.",
-   "oknoOd": "2026-12-31T00:00:00.000Z",
-   "oknoDo": "2026-12-31T00:00:00.000Z",
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "První stupeň se pokusí přistát."
   }
  ]
 }
