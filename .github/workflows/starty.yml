@@ -15,6 +15,9 @@ on:
     - cron: '17 */2 * * *' # v 17. minutě každé sudé hodiny (UTC)
   workflow_dispatch: # ruční spuštění tlačítkem „Run workflow“
 
+# Akce jsou připnuté na konkrétní commit (otisk), ne na značku verze: kdyby
+# někdo značku přepsal, do úlohy s právem zápisu se cizí kód nedostane.
+# Aktualizace: nový otisk z GitHubu (git ls-remote --tags) a verzi do komentáře.
 permissions:
   contents: write
   pages: write
@@ -32,9 +35,9 @@ jobs:
       name: github-pages
       url: ${{ steps.nasazeni.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
-      - uses: dart-lang/setup-dart@v1
+      - uses: dart-lang/setup-dart@2286a0c042b44434fe26d292bbce8d34f7ec662b # v1.8.2
 
       - name: Stáhnout a převést starty
         run: |
@@ -76,9 +79,9 @@ jobs:
           stahni 'https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=TLE' iss.tle tle
           stahni 'https://celestrak.org/NORAD/elements/gp.php?GROUP=last-30-days&FORMAT=JSON' nove-druzice.json druzice
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3.0.1
         with:
           path: verejne
 
       - id: nasazeni
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5

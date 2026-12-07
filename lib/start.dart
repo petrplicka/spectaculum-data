@@ -52,6 +52,16 @@ enum Presnost {
   bool get znamyDen => index <= Presnost.den.index;
 }
 
+/// Adresa z dat o startech, kterou smí aplikace otevřít: jen https:// s
+/// běžným serverem. Data přicházejí ze sítě, takže jiná schémata (intent:,
+/// file:, odkazy do jiných aplikací) a triky typu https://youtube.com@jiny.web
+/// se zahodí.
+Uri? bezpecnaAdresa(String? adresa) {
+  final u = adresa == null ? null : Uri.tryParse(adresa.trim());
+  if (u == null || u.scheme != 'https' || u.host.isEmpty || u.userInfo.isNotEmpty) return null;
+  return u;
+}
+
 class Prenos {
   final String url;
   final String nazev;
@@ -176,7 +186,10 @@ class Start {
       typMise: j['typMise'] as String?,
       draha: j['draha'] as String?,
       popis: j['popis'] as String?,
-      prenos: j['prenos'] == null ? null : Prenos.fromJson(j['prenos'] as Map<String, dynamic>),
+      prenos: switch (j['prenos']) {
+        final Map<String, dynamic> p when bezpecnaAdresa(p['url'] as String?) != null => Prenos.fromJson(p),
+        _ => null, // chybí, nebo adresa, kterou aplikace neotevře
+      },
       oknoOd: cas('oknoOd'),
       oknoDo: cas('oknoDo'),
       pravdepodobnost: j['pravdepodobnost'] as int?,

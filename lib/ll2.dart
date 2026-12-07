@@ -202,7 +202,7 @@ String _misto(_Json? lokace) {
 }
 
 Prenos? _prenos(List<dynamic> videa) {
-  final v = videa.map(_mapa).whereType<_Json>().where((v) => v['url'] is String).toList();
+  final v = videa.map(_mapa).whereType<_Json>().where((v) => bezpecnaAdresa(v['url'] as String?) != null).toList();
   if (v.isEmpty) return null;
   bool oficialni(_Json x) => _mapa(x['type'])?['name'] == 'Official Webcast';
   v.sort((a, b) {
@@ -212,7 +212,7 @@ Prenos? _prenos(List<dynamic> videa) {
   });
   final x = v.first;
   return Prenos(
-    url: x['url'] as String,
+    url: bezpecnaAdresa(x['url'] as String).toString(),
     nazev: x['title'] as String? ?? '',
     vydavatel: x['publisher'] as String? ?? '',
     oficialni: oficialni(x),
