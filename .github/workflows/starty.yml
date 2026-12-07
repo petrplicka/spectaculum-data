@@ -1,11 +1,16 @@
 # Každé 2 hodiny stáhne starty z Launch Library 2, převede je do formátu
-# aplikace a zveřejní verejne/launches.json přes GitHub Pages.
+# aplikace a zveřejní verejne/launches.json přes GitHub Pages. Zároveň zrcadlí
+# dráhová data z CelesTraku (ISS a družice vypuštěné za posledních 30 dní),
+# aby je telefony nestahovaly každý zvlášť a výpadek CelesTraku je neodřízl.
 # Když se seznam startů změní, uloží ho i do repozitáře (historie změn
 # a zároveň „aktivita“, bez které GitHub po 60 dnech plánované běhy vypne).
 
 name: Starty
 
 on:
+  push: # po změně úlohy nebo skriptů se spustí hned
+    branches: [main]
+    paths: ['.github/workflows/**', 'bin/**', 'lib/**']
   schedule:
     - cron: '17 */2 * * *' # v 17. minutě každé sudé hodiny (UTC)
   workflow_dispatch: # ruční spuštění tlačítkem „Run workflow“
@@ -47,6 +52,29 @@ jobs:
             git commit -m 'Aktualizace startů'
             git push
           fi
+
+      - name: Zrcadlit dráhy družic z CelesTraku
+        # Když CelesTrak neodpovídá nebo vrátí nesmysl, převezme se poslední
+        # zveřejněná verze z GitHub Pages. Do repozitáře se dráhy neukládají
+        # (mění se při každém běhu, historie by zbytečně rostla).
+        run: |
+          WEB=https://petrplicka.github.io/spectaculum-data
+          AGENT='Spectaculum (github.com/petrplicka/spectaculum-data)'
+          stahni() { # $1 adresa, $2 soubor, $3 kontrola obsahu
+            if curl -fsS --retry 2 --retry-delay 20 -m 60 -A "$AGENT" "$1" -o "/tmp/$2" && $3 "/tmp/$2"; then
+              mv "/tmp/$2" "verejne/$2"
+              echo "$2: čerstvě z CelesTraku"
+            elif curl -fsS -m 60 "$WEB/$2" -o "/tmp/$2" && $3 "/tmp/$2"; then
+              mv "/tmp/$2" "verejne/$2"
+              echo "::warning::$2: CelesTrak neodpovídá, ponechána předchozí verze"
+            else
+              echo "::warning::$2: není ani předchozí verze, soubor chybí"
+            fi
+          }
+          tle() { grep -q '^1 25544' "$1" && grep -q '^2 25544' "$1"; }
+          druzice() { jq -e 'type == "array" and length > 0' "$1" > /dev/null; }
+          stahni 'https://celestrak.org/NORAD/elements/gp.php?CATNR=25544&FORMAT=TLE' iss.tle tle
+          stahni 'https://celestrak.org/NORAD/elements/gp.php?GROUP=last-30-days&FORMAT=JSON' nove-druzice.json druzice
 
       - uses: actions/upload-pages-artifact@v3
         with:

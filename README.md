@@ -1,7 +1,14 @@
-# Spectaculum – data o startech
+# Spectaculum – data o startech a dráhách družic
 
-Veřejná data pro aplikaci Spectaculum: přehled nadcházejících startů raket
-v češtině, soubor `launches.json`.
+Veřejná data pro aplikaci Spectaculum:
+
+- `launches.json` – přehled nadcházejících startů raket v češtině,
+- `iss.tle` – dráha ISS (TLE) z [CelesTraku](https://celestrak.org/),
+- `nove-druzice.json` – dráhy družic vypuštěných za posledních 30 dní
+  z CelesTraku (aplikace z nich hledá vláčky Starlinku).
+
+Dráhy družic se jen zrcadlí beze změny. Když CelesTrak neodpovídá, zůstane
+na webu předchozí verze. Do repozitáře se neukládají.
 
 - Zdroj: [Launch Library 2](https://thespacedevs.com/llapi) od The Space Devs.
 - Každé 2 hodiny je stáhne úloha GitHub Actions (`.github/workflows/starty.yml`),
