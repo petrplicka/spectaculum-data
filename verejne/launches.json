@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-07T23:53:15.232444Z",
+ "stazeno": "2026-12-08T23:37:57.671209Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -105,7 +105,7 @@
    "oknoDo": "2026-12-13T04:20:00.000Z",
    "sPosadkou": false,
    "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 18 letů. Stupeň přistane na plovoucí plošině na moři."
+   "prvniStupen": "Tento první stupeň už má za sebou 7 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -190,6 +190,32 @@
    "sPosadkou": false,
    "kIss": false,
    "prvniStupen": "Tento první stupeň už má za sebou 29 letů. Stupeň přistane na plovoucí plošině na moři."
+  },
+  {
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "Starlink Group 15-19",
+   "cas": "2026-12-21T20:30:00.000Z",
+   "presnost": "minuta",
+   "stav": "potvrzeno",
+   "misto": "Vandenberg, USA",
+   "rampa": "Space Launch Complex 4E",
+   "poskytovatel": "SpaceX",
+   "typMise": "komunikační družice",
+   "draha": "nízká oběžná dráha",
+   "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "prenos": {
+    "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
+    "nazev": "Starlink Mission",
+    "vydavatel": "X",
+    "oficialni": true
+   },
+   "oknoOd": "2026-12-21T20:30:00.000Z",
+   "oknoDo": "2026-12-22T00:30:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
+   "prvniStupen": "Tento první stupeň už má za sebou 9 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -558,24 +584,6 @@
    "poskytovatel": "i-Space",
    "typMise": "zkušební let",
    "popis": "First test launch of i-Space’s Hyperbola-3 rocket.",
-   "oknoOd": "2026-12-31T00:00:00.000Z",
-   "oknoDo": "2026-12-31T00:00:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
-  {
-   "id": "8d2a11e2-51e3-4841-a616-d41589373025",
-   "raketa": "Dlouhý pochod 10A",
-   "raketaCele": "Dlouhý pochod 10A",
-   "mise": "Demo Flight",
-   "cas": "2026-12-31T00:00:00.000Z",
-   "presnost": "rok",
-   "stav": "planovano",
-   "misto": "Wen-čchang, Čína",
-   "rampa": "301",
-   "poskytovatel": "China Aerospace Science and Technology Corporation",
-   "typMise": "zkušební let",
-   "popis": "First test launch of CASC/CALT’s Long March 10A rocket. Payload is expected to be a prototype of the Low Earth Orbit mission version of the Mengzhou crew spacecraft.",
    "oknoOd": "2026-12-31T00:00:00.000Z",
    "oknoDo": "2026-12-31T00:00:00.000Z",
    "sPosadkou": false,
