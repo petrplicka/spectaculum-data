@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-08T23:37:57.671209Z",
+ "stazeno": "2026-12-09T11:39:27.709260Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -25,7 +25,7 @@
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
    "mise": "NROL-53",
-   "cas": "2026-12-10T14:01:00.000Z",
+   "cas": "2026-12-10T14:00:00.000Z",
    "presnost": "minuta",
    "stav": "potvrzeno",
    "misto": "Vandenberg, USA",
@@ -39,8 +39,8 @@
     "vydavatel": "X",
     "oficialni": true
    },
-   "oknoOd": "2026-12-10T14:01:00.000Z",
-   "oknoDo": "2026-12-10T15:21:00.000Z",
+   "oknoOd": "2026-12-10T14:00:00.000Z",
+   "oknoDo": "2026-12-10T15:20:00.000Z",
    "sPosadkou": false,
    "kIss": false,
    "prvniStupen": "Tento první stupeň už má za sebou 14 letů. Stupeň se vrátí a přistane nedaleko místa startu."
