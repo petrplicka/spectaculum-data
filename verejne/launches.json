@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-12T05:57:28.245297Z",
+ "stazeno": "2026-12-12T22:26:26.852720Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -424,26 +424,6 @@
    "kIss": false
   },
   {
-   "id": "3b94ad50-3505-496e-8a95-b0bc4c0dadc6",
-   "raketa": "Themis Demonstrator",
-   "raketaCele": "Themis Demonstrator",
-   "mise": "T1H-1",
-   "cas": "2026-12-31T00:00:00.000Z",
-   "presnost": "ctvrtleti",
-   "stav": "planovano",
-   "misto": "Esrange, Švédsko",
-   "rampa": "Launch Complex 3B",
-   "poskytovatel": "European Space Agency",
-   "typMise": "zkušební let",
-   "draha": "suborbitální let (nahoru a zpět)",
-   "popis": "First low-altitude hop test of a Themis demonstrator, with a targeted altitude up to 100 m.",
-   "oknoOd": "2026-12-31T00:00:00.000Z",
-   "oknoDo": "2026-12-31T00:00:00.000Z",
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "První stupeň se vrátí a přistane nedaleko místa startu."
-  },
-  {
    "id": "f9a8c9f6-5dc4-4e83-9876-2a51140ec806",
    "raketa": "Electron",
    "raketaCele": "Electron",
@@ -605,6 +585,25 @@
    "sPosadkou": false,
    "kIss": false,
    "prvniStupen": "První stupeň se pokusí přistát."
+  },
+  {
+   "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
+   "raketa": "Mir",
+   "raketaCele": "Mir",
+   "mise": "Demo Flight",
+   "cas": "2026-12-31T00:00:00.000Z",
+   "presnost": "rok",
+   "stav": "planovano",
+   "misto": "Sea Launch, Unknown",
+   "rampa": "ADD Offshore launch platform",
+   "poskytovatel": "Agency for Defense Development",
+   "typMise": "zkušební let",
+   "draha": "nízká oběžná dráha",
+   "popis": "Note: Launch vehicle name is provisional.\r\n\r\nFirst orbital full version launch of the South Korean military small satellite launch vehicle, after 2 sub-orbital tests of individual stages on 30 March and 30 December 2022, and 1 orbital test flight without the 2nd stage on 4 December 2023. Details TBD.",
+   "oknoOd": "2026-12-31T00:00:00.000Z",
+   "oknoDo": "2026-12-31T00:00:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
   }
  ]
 }
