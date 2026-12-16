@@ -1,25 +1,8 @@
 {
  "verze": 1,
- "stazeno": "2026-12-15T21:49:14.706270Z",
+ "stazeno": "2026-12-16T09:53:11.776557Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
-  {
-   "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-   "raketa": "Kinetica 1",
-   "raketaCele": "Kinetica 1",
-   "mise": "neznámý náklad",
-   "cas": "2026-12-16T03:15:00.000Z",
-   "presnost": "hodina",
-   "stav": "potvrzeno",
-   "misto": "Žluté moře, Čína",
-   "rampa": "Yellow Sea (launch location 6)",
-   "poskytovatel": "CAS Space",
-   "popis": "Details TBD.",
-   "oknoOd": "2026-12-16T03:11:00.000Z",
-   "oknoDo": "2026-12-16T04:26:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
   {
    "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
    "raketa": "Electron",
@@ -199,6 +182,25 @@
    "kIss": false
   },
   {
+   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+   "raketa": "Electron",
+   "raketaCele": "Electron",
+   "mise": "LOXSAT 1",
+   "cas": "2026-12-21T01:45:00.000Z",
+   "presnost": "minuta",
+   "stav": "upresnuje",
+   "misto": "Mahia, Nový Zéland",
+   "rampa": "Unknown Pad",
+   "poskytovatel": "Rocket Lab",
+   "typMise": "zkouška nové techniky",
+   "draha": "nízká oběžná dráha",
+   "popis": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
+   "oknoOd": "2026-12-21T01:45:00.000Z",
+   "oknoDo": "2026-12-21T01:45:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
+  },
+  {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
@@ -372,25 +374,6 @@
    "typMise": "vojenská nebo tajná mise",
    "draha": "polární dráha",
    "popis": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for simpler hand-offs, greater bandwidth and fault tolerance.",
-   "oknoOd": "2026-12-31T00:00:00.000Z",
-   "oknoDo": "2026-12-31T00:00:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
-  {
-   "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-   "raketa": "Electron",
-   "raketaCele": "Electron",
-   "mise": "LOXSAT 1",
-   "cas": "2026-12-31T00:00:00.000Z",
-   "presnost": "rok",
-   "stav": "planovano",
-   "misto": "Mahia, Nový Zéland",
-   "rampa": "Unknown Pad",
-   "poskytovatel": "Rocket Lab",
-   "typMise": "zkouška nové techniky",
-   "draha": "nízká oběžná dráha",
-   "popis": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
    "oknoOd": "2026-12-31T00:00:00.000Z",
    "oknoDo": "2026-12-31T00:00:00.000Z",
    "sPosadkou": false,
@@ -596,6 +579,25 @@
    "oknoDo": "2027-01-11T01:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
+  },
+  {
+   "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
+   "raketa": "Atlas V N22",
+   "raketaCele": "Atlas V N22",
+   "mise": "Starliner-1",
+   "cas": "2027-01-14T00:00:00.000Z",
+   "presnost": "den",
+   "stav": "planovano",
+   "misto": "Cape Canaveral, USA",
+   "rampa": "Space Launch Complex 41",
+   "poskytovatel": "United Launch Alliance",
+   "typMise": "let s lidmi",
+   "draha": "nízká oběžná dráha",
+   "popis": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
+   "oknoOd": "2027-01-14T00:00:00.000Z",
+   "oknoDo": "2027-01-14T00:00:00.000Z",
+   "sPosadkou": true,
+   "kIss": true
   }
  ]
 }
