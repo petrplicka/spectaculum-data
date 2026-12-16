@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-16T09:53:11.776557Z",
+ "stazeno": "2026-12-16T19:57:06.121301Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -8,7 +8,7 @@
    "raketa": "Electron",
    "raketaCele": "Electron",
    "mise": "Blizzard",
-   "cas": "2026-12-16T17:30:00.000Z",
+   "cas": "2026-12-16T20:00:00.000Z",
    "presnost": "hodina",
    "stav": "potvrzeno",
    "misto": "Wallops, USA",
@@ -17,6 +17,12 @@
    "typMise": "vojenská nebo tajná mise",
    "draha": "suborbitální let (nahoru a zpět)",
    "popis": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+   "prenos": {
+    "url": "https://www.youtube.com/watch?v=DjVaK7Lg6vU",
+    "nazev": "HASTE Blizzard Launch Live!",
+    "vydavatel": "Lets Talk Space-Kyle",
+    "oficialni": false
+   },
    "oknoOd": "2026-12-16T17:30:00.000Z",
    "oknoDo": "2026-12-16T23:15:00.000Z",
    "sPosadkou": false,
@@ -27,8 +33,8 @@
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
    "mise": "USSF-491",
-   "cas": "2026-12-17T02:21:00.000Z",
-   "presnost": "minuta",
+   "cas": "2026-12-17T04:16:56.000Z",
+   "presnost": "sekunda",
    "stav": "potvrzeno",
    "misto": "Vandenberg, USA",
    "rampa": "Space Launch Complex 4E",
