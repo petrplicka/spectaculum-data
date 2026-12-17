@@ -1,34 +1,8 @@
 {
  "verze": 1,
- "stazeno": "2026-12-17T01:27:24.414452Z",
+ "stazeno": "2026-12-17T08:34:12.362433Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
-  {
-   "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
-   "raketa": "Falcon 9",
-   "raketaCele": "Falcon 9 Block 5",
-   "mise": "USSF-491",
-   "cas": "2026-12-17T04:16:56.000Z",
-   "presnost": "sekunda",
-   "stav": "potvrzeno",
-   "misto": "Vandenberg, USA",
-   "rampa": "Space Launch Complex 4E",
-   "poskytovatel": "SpaceX",
-   "typMise": "vojenská nebo tajná mise",
-   "draha": "nízká oběžná dráha",
-   "popis": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-   "prenos": {
-    "url": "https://x.com/i/broadcasts/2lgXAnpmAebLqr",
-    "nazev": "USSF-491 Mission",
-    "vydavatel": "X",
-    "oficialni": true
-   },
-   "oknoOd": "2026-12-17T02:21:00.000Z",
-   "oknoDo": "2026-12-17T06:21:00.000Z",
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 18 letů. Stupeň přistane na plovoucí plošině na moři."
-  },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
    "raketa": "Ariane 62",
@@ -602,6 +576,25 @@
    "popis": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
    "oknoOd": "2027-01-22T06:00:00.000Z",
    "oknoDo": "2027-01-22T06:20:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
+  },
+  {
+   "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
+   "raketa": "Electron",
+   "raketaCele": "Electron",
+   "mise": "Aspera",
+   "cas": "2027-01-29T00:00:00.000Z",
+   "presnost": "den",
+   "stav": "planovano",
+   "misto": "Mahia, Nový Zéland",
+   "rampa": "Unknown Pad",
+   "poskytovatel": "Rocket Lab",
+   "typMise": "astrofyzika",
+   "draha": "nízká oběžná dráha",
+   "popis": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
+   "oknoOd": "2027-01-29T00:00:00.000Z",
+   "oknoDo": "2027-01-29T00:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
   }
