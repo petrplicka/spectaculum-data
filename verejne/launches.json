@@ -1,33 +1,8 @@
 {
  "verze": 1,
- "stazeno": "2026-12-16T19:57:06.121301Z",
+ "stazeno": "2026-12-17T01:27:24.414452Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
-  {
-   "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
-   "raketa": "Electron",
-   "raketaCele": "Electron",
-   "mise": "Blizzard",
-   "cas": "2026-12-16T20:00:00.000Z",
-   "presnost": "hodina",
-   "stav": "potvrzeno",
-   "misto": "Wallops, USA",
-   "rampa": "Rocket Lab Launch Complex 2 (Launch Area 0 C)",
-   "poskytovatel": "Rocket Lab",
-   "typMise": "vojenská nebo tajná mise",
-   "draha": "suborbitální let (nahoru a zpět)",
-   "popis": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
-   "prenos": {
-    "url": "https://www.youtube.com/watch?v=DjVaK7Lg6vU",
-    "nazev": "HASTE Blizzard Launch Live!",
-    "vydavatel": "Lets Talk Space-Kyle",
-    "oficialni": false
-   },
-   "oknoOd": "2026-12-16T17:30:00.000Z",
-   "oknoDo": "2026-12-16T23:15:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
   {
    "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
    "raketa": "Falcon 9",
@@ -162,6 +137,12 @@
    "typMise": "komunikační družice",
    "draha": "nízká oběžná dráha",
    "popis": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+   "prenos": {
+    "url": "https://www.youtube.com/watch?v=HP8cnsgYsn8",
+    "nazev": "SPACEX LAUNCHES STARSHIP FLIGHT 16 - Launch & Booster Catch Attempt",
+    "vydavatel": "NASASpaceflight",
+    "oficialni": false
+   },
    "oknoOd": "2026-12-20T21:00:00.000Z",
    "oknoDo": "2026-12-20T22:15:00.000Z",
    "sPosadkou": false,
@@ -604,6 +585,25 @@
    "oknoDo": "2027-01-14T00:00:00.000Z",
    "sPosadkou": true,
    "kIss": true
+  },
+  {
+   "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
+   "raketa": "KAIROS",
+   "raketaCele": "Kii-based Advanced & Instant ROcket System",
+   "mise": "JSDF SDA Demonstration satellite",
+   "cas": "2027-01-22T06:00:00.000Z",
+   "presnost": "minuta",
+   "stav": "potvrzeno",
+   "misto": "Spaceport Kii, Japonsko",
+   "rampa": "Space One Launch Pad",
+   "poskytovatel": "Space One",
+   "typMise": "Space Situational Awareness",
+   "draha": "dráha synchronní se Sluncem",
+   "popis": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
+   "oknoOd": "2027-01-22T06:00:00.000Z",
+   "oknoDo": "2027-01-22T06:20:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
   }
  ]
 }
