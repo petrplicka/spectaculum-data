@@ -1,33 +1,8 @@
 {
  "verze": 1,
- "stazeno": "2026-12-17T22:13:38.074574Z",
+ "stazeno": "2026-12-18T01:33:23.109748Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
-  {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "raketa": "Ariane 62",
-   "raketaCele": "Ariane 62",
-   "mise": "Metop-SG B1",
-   "cas": "2026-12-18T00:36:00.000Z",
-   "presnost": "minuta",
-   "stav": "potvrzeno",
-   "misto": "Kourou, Francouzská Guyana",
-   "rampa": "Ariane Launch Area 4",
-   "poskytovatel": "Arianespace",
-   "typMise": "pozorování Země",
-   "draha": "dráha synchronní se Sluncem",
-   "popis": "Second of EUMETSAT's second generation of Metop weather satellites.",
-   "prenos": {
-    "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
-    "nazev": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-    "vydavatel": "Arianespace",
-    "oficialni": true
-   },
-   "oknoOd": "2026-12-18T00:36:00.000Z",
-   "oknoDo": "2026-12-18T00:36:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
   {
    "id": "71b49ac5-941f-4804-9943-e9346877914a",
    "raketa": "Dlouhý pochod 6A",
@@ -42,6 +17,31 @@
    "popis": "Details TBD.",
    "oknoOd": "2026-12-18T17:04:00.000Z",
    "oknoDo": "2026-12-18T17:25:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "raketa": "Ariane 62",
+   "raketaCele": "Ariane 62",
+   "mise": "Metop-SG B1",
+   "cas": "2026-12-19T00:37:05.000Z",
+   "presnost": "sekunda",
+   "stav": "upresnuje",
+   "misto": "Kourou, Francouzská Guyana",
+   "rampa": "Ariane Launch Area 4",
+   "poskytovatel": "Arianespace",
+   "typMise": "pozorování Země",
+   "draha": "dráha synchronní se Sluncem",
+   "popis": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "prenos": {
+    "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
+    "nazev": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+    "vydavatel": "Arianespace",
+    "oficialni": true
+   },
+   "oknoOd": "2026-12-19T00:37:05.000Z",
+   "oknoDo": "2026-12-19T00:37:05.000Z",
    "sPosadkou": false,
    "kIss": false
   },
@@ -76,7 +76,7 @@
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
    "mise": "Starlink Group 15-21",
-   "cas": "2026-12-19T16:35:00.000Z",
+   "cas": "2026-12-20T20:45:00.000Z",
    "presnost": "minuta",
    "stav": "potvrzeno",
    "misto": "Vandenberg, USA",
@@ -91,8 +91,8 @@
     "vydavatel": "X",
     "oficialni": true
    },
-   "oknoOd": "2026-12-19T16:35:00.000Z",
-   "oknoDo": "2026-12-19T20:35:00.000Z",
+   "oknoOd": "2026-12-20T20:45:00.000Z",
+   "oknoDo": "2026-12-21T00:45:00.000Z",
    "sPosadkou": false,
    "kIss": false,
    "prvniStupen": "Tento první stupeň už má za sebou 29 letů. Stupeň přistane na plovoucí plošině na moři."
@@ -149,7 +149,7 @@
    "mise": "LOXSAT 1",
    "cas": "2026-12-21T01:45:00.000Z",
    "presnost": "minuta",
-   "stav": "upresnuje",
+   "stav": "potvrzeno",
    "misto": "Mahia, Nový Zéland",
    "rampa": "Unknown Pad",
    "poskytovatel": "Rocket Lab",
