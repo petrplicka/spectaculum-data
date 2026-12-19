@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-19T01:24:49.010273Z",
+ "stazeno": "2026-12-19T08:02:39.373098Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -8,7 +8,7 @@
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
    "mise": "Amazon Leo (LF-04)",
-   "cas": "2026-12-19T08:53:00.000Z",
+   "cas": "2026-12-19T08:54:00.000Z",
    "presnost": "minuta",
    "stav": "potvrzeno",
    "misto": "Cape Canaveral, USA",
@@ -23,7 +23,7 @@
     "vydavatel": "X",
     "oficialni": true
    },
-   "oknoOd": "2026-12-19T08:53:00.000Z",
+   "oknoOd": "2026-12-19T08:54:00.000Z",
    "oknoDo": "2026-12-19T11:18:00.000Z",
    "pravdepodobnost": 55,
    "sPosadkou": false,
