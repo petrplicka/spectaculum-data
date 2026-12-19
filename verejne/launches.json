@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-18T22:09:07.816308Z",
+ "stazeno": "2026-12-19T01:24:49.010273Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -29,6 +29,31 @@
    "sPosadkou": false,
    "kIss": false,
    "prvniStupen": "Tento první stupeň už má za sebou 29 letů. Stupeň přistane na plovoucí plošině na moři."
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "raketa": "Ariane 62",
+   "raketaCele": "Ariane 62",
+   "mise": "Metop-SG B1",
+   "cas": "2026-12-20T00:36:00.000Z",
+   "presnost": "minuta",
+   "stav": "potvrzeno",
+   "misto": "Kourou, Francouzská Guyana",
+   "rampa": "Ariane Launch Area 4",
+   "poskytovatel": "Arianespace",
+   "typMise": "pozorování Země",
+   "draha": "dráha synchronní se Sluncem",
+   "popis": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "prenos": {
+    "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
+    "nazev": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+    "vydavatel": "Arianespace",
+    "oficialni": true
+   },
+   "oknoOd": "2026-12-20T00:36:00.000Z",
+   "oknoDo": "2026-12-20T00:36:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
   },
   {
    "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -256,31 +281,6 @@
    "popis": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
    "oknoOd": "2026-12-28T20:00:00.000Z",
    "oknoDo": "2026-12-28T23:00:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
-  {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "raketa": "Ariane 62",
-   "raketaCele": "Ariane 62",
-   "mise": "Metop-SG B1",
-   "cas": "2026-12-31T00:00:00.000Z",
-   "presnost": "mesic",
-   "stav": "planovano",
-   "misto": "Kourou, Francouzská Guyana",
-   "rampa": "Ariane Launch Area 4",
-   "poskytovatel": "Arianespace",
-   "typMise": "pozorování Země",
-   "draha": "dráha synchronní se Sluncem",
-   "popis": "Second of EUMETSAT's second generation of Metop weather satellites.",
-   "prenos": {
-    "url": "https://www.youtube.com/watch?v=AD0MyjLVnMw",
-    "nazev": "Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-    "vydavatel": "Arianespace",
-    "oficialni": true
-   },
-   "oknoOd": "2026-12-31T00:00:00.000Z",
-   "oknoDo": "2026-12-31T00:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
   },
