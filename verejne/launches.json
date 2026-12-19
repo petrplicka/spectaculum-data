@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-19T14:17:44.067879Z",
+ "stazeno": "2026-12-19T19:52:40.738741Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -439,7 +439,26 @@
    "presnost": "mesic",
    "stav": "planovano",
    "misto": "Cape Canaveral, USA",
-   "rampa": "Unknown Pad",
+   "rampa": "Space Launch Complex 40",
+   "poskytovatel": "SpaceX",
+   "typMise": "komunikační družice",
+   "draha": "nízká oběžná dráha",
+   "popis": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+   "oknoOd": "2027-01-31T00:00:00.000Z",
+   "oknoDo": "2027-01-31T00:00:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
+  },
+  {
+   "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "Amazon Leo (LF-06)",
+   "cas": "2027-01-31T00:00:00.000Z",
+   "presnost": "mesic",
+   "stav": "planovano",
+   "misto": "Cape Canaveral, USA",
+   "rampa": "Space Launch Complex 40",
    "poskytovatel": "SpaceX",
    "typMise": "komunikační družice",
    "draha": "nízká oběžná dráha",
@@ -581,25 +600,6 @@
    "popis": "First flight of Astra Space's second generation small satellite launch vehicle.",
    "oknoOd": "2027-01-31T00:00:00.000Z",
    "oknoDo": "2027-01-31T00:00:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
-  {
-   "id": "cb0c27fd-496c-4f74-aa04-9c0e5af33e3c",
-   "raketa": "Epsilon S",
-   "raketaCele": "Epsilon S",
-   "mise": "Demo Flight",
-   "cas": "2027-02-01T03:30:00.000Z",
-   "presnost": "minuta",
-   "stav": "potvrzeno",
-   "misto": "Učinoura, Japonsko",
-   "rampa": "Mu Center",
-   "poskytovatel": "Japan Aerospace Exploration Agency",
-   "typMise": "zkušební let",
-   "draha": "dráha synchronní se Sluncem",
-   "popis": "Demonstration flight of the Epsilon S launch vehicle. It will carry the Satellite Laser Ranging (SLR) payload, an orbit verification payload consisting of a passive satellite with laser reflecting mirrors for precise tracking of the orbit of the SLR.",
-   "oknoOd": "2027-02-01T03:30:00.000Z",
-   "oknoDo": "2027-02-01T08:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
   }
