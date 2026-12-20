@@ -1,35 +1,8 @@
 {
  "verze": 1,
- "stazeno": "2026-12-20T18:34:48.792661Z",
+ "stazeno": "2026-12-20T23:40:21.826888Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
-  {
-   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
-   "raketa": "Starship",
-   "raketaCele": "Starship V3",
-   "mise": "Starlink Group 31-3 (Starship Flight 16)",
-   "cas": "2026-12-20T21:01:29.000Z",
-   "presnost": "sekunda",
-   "stav": "potvrzeno",
-   "misto": "Starbase, USA",
-   "rampa": "Orbital Launch Pad 2",
-   "poskytovatel": "SpaceX",
-   "typMise": "komunikační družice",
-   "draha": "nízká oběžná dráha",
-   "popis": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
-   "prenos": {
-    "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
-    "nazev": "Starship Flight 16",
-    "vydavatel": "X",
-    "oficialni": true
-   },
-   "oknoOd": "2026-12-20T21:00:00.000Z",
-   "oknoDo": "2026-12-20T22:15:00.000Z",
-   "pravdepodobnost": 45,
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "První stupeň se vrátí a přistane nedaleko místa startu."
-  },
   {
    "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
    "raketa": "Dlouhý pochod 8A",
@@ -44,6 +17,12 @@
    "typMise": "komunikační družice",
    "draha": "nízká oběžná dráha",
    "popis": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+   "prenos": {
+    "url": "https://www.youtube.com/watch?v=uTAbVj1D3vQ",
+    "nazev": "(NO COMMENTARY) Watch Long March 8A Launch SatNet LEO Group 32 from Wenchang, LIVE!!",
+    "vydavatel": "ThatSpaceDogeGuy",
+    "oficialni": false
+   },
    "oknoOd": "2026-12-21T00:35:00.000Z",
    "oknoDo": "2026-12-21T01:00:00.000Z",
    "sPosadkou": false,
@@ -65,6 +44,32 @@
    "oknoDo": "2026-12-21T18:50:00.000Z",
    "sPosadkou": false,
    "kIss": false
+  },
+  {
+   "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
+   "raketa": "Starship",
+   "raketaCele": "Starship V3",
+   "mise": "Starlink Group 31-3 (Starship Flight 16)",
+   "cas": "2026-12-21T21:00:00.000Z",
+   "presnost": "minuta",
+   "stav": "potvrzeno",
+   "misto": "Starbase, USA",
+   "rampa": "Orbital Launch Pad 2",
+   "poskytovatel": "SpaceX",
+   "typMise": "komunikační družice",
+   "draha": "nízká oběžná dráha",
+   "popis": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
+   "prenos": {
+    "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
+    "nazev": "Starship Flight 16",
+    "vydavatel": "X",
+    "oficialni": true
+   },
+   "oknoOd": "2026-12-21T21:00:00.000Z",
+   "oknoDo": "2026-12-21T22:15:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
+   "prvniStupen": "První stupeň se vrátí a přistane nedaleko místa startu."
   },
   {
    "id": "22e117bf-041c-49d5-9d09-7b180036e143",
