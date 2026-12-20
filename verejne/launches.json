@@ -1,41 +1,15 @@
 {
  "verze": 1,
- "stazeno": "2026-12-20T05:15:38.431852Z",
+ "stazeno": "2026-12-20T18:34:48.792661Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
-  {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "raketa": "Falcon 9",
-   "raketaCele": "Falcon 9 Block 5",
-   "mise": "Starlink Group 15-21",
-   "cas": "2026-12-20T20:59:29.000Z",
-   "presnost": "sekunda",
-   "stav": "potvrzeno",
-   "misto": "Vandenberg, USA",
-   "rampa": "Space Launch Complex 4E",
-   "poskytovatel": "SpaceX",
-   "typMise": "komunikační družice",
-   "draha": "nízká oběžná dráha",
-   "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "prenos": {
-    "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
-    "nazev": "Starlink Mission",
-    "vydavatel": "X",
-    "oficialni": true
-   },
-   "oknoOd": "2026-12-20T20:45:00.000Z",
-   "oknoDo": "2026-12-21T00:45:00.000Z",
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 9 letů. Stupeň přistane na plovoucí plošině na moři."
-  },
   {
    "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
    "raketa": "Starship",
    "raketaCele": "Starship V3",
    "mise": "Starlink Group 31-3 (Starship Flight 16)",
-   "cas": "2026-12-20T21:00:00.000Z",
-   "presnost": "minuta",
+   "cas": "2026-12-20T21:01:29.000Z",
+   "presnost": "sekunda",
    "stav": "potvrzeno",
    "misto": "Starbase, USA",
    "rampa": "Orbital Launch Pad 2",
@@ -44,13 +18,14 @@
    "draha": "nízká oběžná dráha",
    "popis": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster’s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship’s heatshield and transmit imagery down to operators.",
    "prenos": {
-    "url": "https://www.youtube.com/watch?v=4JHyMzjx-o4",
-    "nazev": "[4K] Watch Starship Flight 16 Launch and Booster Catch(?)",
-    "vydavatel": "Everyday Astronaut",
-    "oficialni": false
+    "url": "https://x.com/i/broadcasts/2MELkbklKBlopK",
+    "nazev": "Starship Flight 16",
+    "vydavatel": "X",
+    "oficialni": true
    },
    "oknoOd": "2026-12-20T21:00:00.000Z",
    "oknoDo": "2026-12-20T22:15:00.000Z",
+   "pravdepodobnost": 45,
    "sPosadkou": false,
    "kIss": false,
    "prvniStupen": "První stupeň se vrátí a přistane nedaleko místa startu."
@@ -155,10 +130,10 @@
    "kIss": false
   },
   {
-   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
-   "mise": "Starlink Group 15-19",
+   "mise": "Starlink Group 15-21",
    "cas": "2026-12-23T20:02:00.000Z",
    "presnost": "minuta",
    "stav": "potvrzeno",
@@ -169,7 +144,7 @@
    "draha": "nízká oběžná dráha",
    "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
    "prenos": {
-    "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
+    "url": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
     "nazev": "Starlink Mission",
     "vydavatel": "X",
     "oficialni": true
@@ -178,7 +153,7 @@
    "oknoDo": "2026-12-24T00:02:00.000Z",
    "sPosadkou": false,
    "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 15 letů. Stupeň přistane na plovoucí plošině na moři."
+   "prvniStupen": "Tento první stupeň už má za sebou 9 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -275,6 +250,32 @@
    "oknoDo": "2026-12-28T23:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
+  },
+  {
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "Starlink Group 15-19",
+   "cas": "2026-12-30T18:21:00.000Z",
+   "presnost": "minuta",
+   "stav": "potvrzeno",
+   "misto": "Vandenberg, USA",
+   "rampa": "Space Launch Complex 4E",
+   "poskytovatel": "SpaceX",
+   "typMise": "komunikační družice",
+   "draha": "nízká oběžná dráha",
+   "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "prenos": {
+    "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
+    "nazev": "Starlink Mission",
+    "vydavatel": "X",
+    "oficialni": true
+   },
+   "oknoOd": "2026-12-30T18:21:00.000Z",
+   "oknoDo": "2026-12-30T22:21:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
+   "prvniStupen": "Tento první stupeň už má za sebou 15 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
