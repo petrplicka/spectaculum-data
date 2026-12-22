@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-22T15:57:35.502909Z",
+ "stazeno": "2026-12-22T21:32:44.930838Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -8,17 +8,23 @@
    "raketa": "Electron",
    "raketaCele": "Electron",
    "mise": "LOX'd & Loaded (LOXSAT 1)",
-   "cas": "2026-12-23T01:45:00.000Z",
+   "cas": "2026-12-23T04:45:00.000Z",
    "presnost": "minuta",
    "stav": "potvrzeno",
    "misto": "Mahia, Nový Zéland",
-   "rampa": "Unknown Pad",
+   "rampa": "Rocket Lab Launch Complex 1B",
    "poskytovatel": "Rocket Lab",
    "typMise": "zkouška nové techniky",
    "draha": "nízká oběžná dráha",
    "popis": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
-   "oknoOd": "2026-12-23T01:45:00.000Z",
-   "oknoDo": "2026-12-23T01:45:00.000Z",
+   "prenos": {
+    "url": "https://www.youtube.com/watch?v=XXhtGLsOodw",
+    "nazev": "Rocket Lab Launch - LOX'd and Loaded",
+    "vydavatel": "Rocket Lab",
+    "oficialni": true
+   },
+   "oknoOd": "2026-12-23T04:45:00.000Z",
+   "oknoDo": "2026-12-23T04:45:00.000Z",
    "sPosadkou": false,
    "kIss": false
   },
@@ -192,31 +198,6 @@
    "prvniStupen": "Tento první stupeň už má za sebou 15 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
-   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-   "raketa": "Ariane 62",
-   "raketaCele": "Ariane 62",
-   "mise": "Metop-SG B1",
-   "cas": "2026-12-31T00:00:00.000Z",
-   "presnost": "mesic",
-   "stav": "planovano",
-   "misto": "Kourou, Francouzská Guyana",
-   "rampa": "Ariane Launch Area 4",
-   "poskytovatel": "Arianespace",
-   "typMise": "pozorování Země",
-   "draha": "dráha synchronní se Sluncem",
-   "popis": "Second of EUMETSAT's second generation of Metop weather satellites.",
-   "prenos": {
-    "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
-    "nazev": "Report | Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
-    "vydavatel": "Arianespace",
-    "oficialni": true
-   },
-   "oknoOd": "2026-12-31T00:00:00.000Z",
-   "oknoDo": "2026-12-31T00:00:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
-  {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "raketa": "Vega-C",
    "raketaCele": "Vega-C",
@@ -348,6 +329,31 @@
    "popis": "Aspera houses an ultraviolet telescope and will examine hot gas in the  intergalactic medium, thought to be contributing to the birth of stars and planets. Aspera will be the first NASA astrophysics mission to gather and map these ultraviolet light signatures, potentially unlocking a deeper understanding of the origins of stars, planets, and life in the universe.",
    "oknoOd": "2027-01-29T00:00:00.000Z",
    "oknoDo": "2027-01-29T00:00:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
+  },
+  {
+   "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+   "raketa": "Ariane 62",
+   "raketaCele": "Ariane 62",
+   "mise": "Metop-SG B1",
+   "cas": "2027-01-31T00:00:00.000Z",
+   "presnost": "mesic",
+   "stav": "planovano",
+   "misto": "Kourou, Francouzská Guyana",
+   "rampa": "Ariane Launch Area 4",
+   "poskytovatel": "Arianespace",
+   "typMise": "pozorování Země",
+   "draha": "dráha synchronní se Sluncem",
+   "popis": "Second of EUMETSAT's second generation of Metop weather satellites.",
+   "prenos": {
+    "url": "https://www.youtube.com/watch?v=PK3ktub36WM",
+    "nazev": "Report | Vol VA272 | Metop-SGB1 | Ariane 6 I Arianespace",
+    "vydavatel": "Arianespace",
+    "oficialni": true
+   },
+   "oknoOd": "2027-01-31T00:00:00.000Z",
+   "oknoDo": "2027-01-31T00:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
   },
