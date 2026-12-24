@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-24T17:20:25.864043Z",
+ "stazeno": "2026-12-24T23:02:54.681057Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -17,25 +17,6 @@
    "popis": "Details TBD.",
    "oknoOd": "2026-12-26T11:32:00.000Z",
    "oknoDo": "2026-12-26T11:54:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
-  {
-   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
-   "raketa": "Electron",
-   "raketaCele": "Electron",
-   "mise": "BlackSky Gen-3 7",
-   "cas": "2026-12-26T12:45:00.000Z",
-   "presnost": "hodina",
-   "stav": "potvrzeno",
-   "misto": "Mahia, Nový Zéland",
-   "rampa": "Unknown Pad",
-   "poskytovatel": "Rocket Lab",
-   "typMise": "pozorování Země",
-   "draha": "nízká oběžná dráha",
-   "popis": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
-   "oknoOd": "2026-12-26T12:45:00.000Z",
-   "oknoDo": "2026-12-26T15:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
   },
@@ -75,6 +56,25 @@
    "popis": "12 LEO communications satellites for Chinese car manufacturer Geely Automotive for testing autonomous driving/inter-vehicle communication services. They also carry payloads for ocean observation.",
    "oknoOd": "2026-12-27T00:41:00.000Z",
    "oknoDo": "2026-12-27T01:02:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
+  },
+  {
+   "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+   "raketa": "Electron",
+   "raketaCele": "Electron",
+   "mise": "BlackSky Gen-3 7",
+   "cas": "2026-12-27T12:15:00.000Z",
+   "presnost": "hodina",
+   "stav": "potvrzeno",
+   "misto": "Mahia, Nový Zéland",
+   "rampa": "Unknown Pad",
+   "poskytovatel": "Rocket Lab",
+   "typMise": "pozorování Země",
+   "draha": "nízká oběžná dráha",
+   "popis": "Note: Payload and customer identities uncertain and is per launch drop zones locations, TBC.\r\n\r\n\r\n7th of the BlackSky Gen-3 high resolution Earth-imaging satellites.",
+   "oknoOd": "2026-12-27T12:15:00.000Z",
+   "oknoDo": "2026-12-27T15:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
   },
@@ -130,32 +130,6 @@
    "prvniStupen": "Tento první stupeň už má za sebou 27 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
-   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "raketa": "Falcon 9",
-   "raketaCele": "Falcon 9 Block 5",
-   "mise": "Starlink Group 15-19",
-   "cas": "2026-12-30T18:21:00.000Z",
-   "presnost": "minuta",
-   "stav": "potvrzeno",
-   "misto": "Vandenberg, USA",
-   "rampa": "Space Launch Complex 4E",
-   "poskytovatel": "SpaceX",
-   "typMise": "komunikační družice",
-   "draha": "nízká oběžná dráha",
-   "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "prenos": {
-    "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
-    "nazev": "Starlink Mission",
-    "vydavatel": "SpaceX",
-    "oficialni": true
-   },
-   "oknoOd": "2026-12-30T18:21:00.000Z",
-   "oknoDo": "2026-12-30T22:21:00.000Z",
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 15 letů. Stupeň přistane na plovoucí plošině na moři."
-  },
-  {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
    "raketa": "Soyuz 2.1b/Fregat",
    "raketaCele": "Soyuz 2.1b Fregat",
@@ -175,24 +149,30 @@
    "kIss": false
   },
   {
-   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
-   "mise": "NROL-195",
-   "cas": "2027-01-03T08:50:00.000Z",
+   "mise": "Starlink Group 15-19",
+   "cas": "2027-01-02T17:38:00.000Z",
    "presnost": "minuta",
-   "stav": "upresnuje",
+   "stav": "potvrzeno",
    "misto": "Vandenberg, USA",
    "rampa": "Space Launch Complex 4E",
    "poskytovatel": "SpaceX",
-   "typMise": "vojenská nebo tajná mise",
+   "typMise": "komunikační družice",
    "draha": "nízká oběžná dráha",
-   "popis": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-   "oknoOd": "2027-01-03T08:50:00.000Z",
-   "oknoDo": "2027-01-03T12:50:00.000Z",
+   "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "prenos": {
+    "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
+    "nazev": "Starlink Mission",
+    "vydavatel": "SpaceX",
+    "oficialni": true
+   },
+   "oknoOd": "2027-01-02T17:38:00.000Z",
+   "oknoDo": "2027-01-02T21:38:00.000Z",
    "sPosadkou": false,
    "kIss": false,
-   "prvniStupen": "První stupeň se vrátí a přistane nedaleko místa startu."
+   "prvniStupen": "Tento první stupeň už má za sebou 15 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -370,6 +350,26 @@
    "oknoDo": "2027-01-31T00:00:00.000Z",
    "sPosadkou": true,
    "kIss": true,
+   "prvniStupen": "První stupeň se vrátí a přistane nedaleko místa startu."
+  },
+  {
+   "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "NROL-195",
+   "cas": "2027-01-31T00:00:00.000Z",
+   "presnost": "mesic",
+   "stav": "planovano",
+   "misto": "Vandenberg, USA",
+   "rampa": "Space Launch Complex 4E",
+   "poskytovatel": "SpaceX",
+   "typMise": "vojenská nebo tajná mise",
+   "draha": "nízká oběžná dráha",
+   "popis": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "oknoOd": "2027-01-31T00:00:00.000Z",
+   "oknoDo": "2027-01-31T00:00:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
    "prvniStupen": "První stupeň se vrátí a přistane nedaleko místa startu."
   },
   {
