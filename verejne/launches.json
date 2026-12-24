@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-24T00:28:59.406777Z",
+ "stazeno": "2026-12-24T08:58:18.636469Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -19,26 +19,6 @@
    "oknoDo": "2026-12-24T14:46:00.000Z",
    "sPosadkou": false,
    "kIss": false
-  },
-  {
-   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-   "raketa": "Falcon 9",
-   "raketaCele": "Falcon 9 Block 5",
-   "mise": "Starlink Group 15-21",
-   "cas": "2026-12-24T19:47:00.000Z",
-   "presnost": "minuta",
-   "stav": "potvrzeno",
-   "misto": "Vandenberg, USA",
-   "rampa": "Space Launch Complex 4E",
-   "poskytovatel": "SpaceX",
-   "typMise": "komunikační družice",
-   "draha": "nízká oběžná dráha",
-   "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "oknoOd": "2026-12-24T19:47:00.000Z",
-   "oknoDo": "2026-12-24T23:47:00.000Z",
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 9 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -75,6 +55,26 @@
    "oknoDo": "2026-12-26T15:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
+  },
+  {
+   "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "Starlink Group 15-21",
+   "cas": "2026-12-26T19:18:00.000Z",
+   "presnost": "minuta",
+   "stav": "potvrzeno",
+   "misto": "Vandenberg, USA",
+   "rampa": "Space Launch Complex 4E",
+   "poskytovatel": "SpaceX",
+   "typMise": "komunikační družice",
+   "draha": "nízká oběžná dráha",
+   "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "oknoOd": "2026-12-26T19:18:00.000Z",
+   "oknoDo": "2026-12-26T23:18:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
+   "prvniStupen": "Tento první stupeň už má za sebou 9 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
