@@ -1,25 +1,8 @@
 {
  "verze": 1,
- "stazeno": "2026-12-24T08:58:18.636469Z",
+ "stazeno": "2026-12-24T17:20:25.864043Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
-  {
-   "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
-   "raketa": "Dlouhý pochod 2C",
-   "raketaCele": "Dlouhý pochod 2C",
-   "mise": "neznámý náklad",
-   "cas": "2026-12-24T14:25:00.000Z",
-   "presnost": "hodina",
-   "stav": "potvrzeno",
-   "misto": "Si-čchang, Čína",
-   "rampa": "Launch Complex 3 (LC-3/LA-1)",
-   "poskytovatel": "China Aerospace Science and Technology Corporation",
-   "popis": "Details TBD.",
-   "oknoOd": "2026-12-24T14:21:00.000Z",
-   "oknoDo": "2026-12-24T14:46:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
   {
    "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
    "raketa": "Dlouhý pochod 4B",
@@ -96,32 +79,6 @@
    "kIss": false
   },
   {
-   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "raketa": "Falcon 9",
-   "raketaCele": "Falcon 9 Block 5",
-   "mise": "USSF-494",
-   "cas": "2026-12-28T01:48:00.000Z",
-   "presnost": "minuta",
-   "stav": "potvrzeno",
-   "misto": "Vandenberg, USA",
-   "rampa": "Space Launch Complex 4E",
-   "poskytovatel": "SpaceX",
-   "typMise": "vojenská nebo tajná mise",
-   "draha": "nízká oběžná dráha",
-   "popis": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-   "prenos": {
-    "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
-    "nazev": "USSF-494 Mission",
-    "vydavatel": "X",
-    "oficialni": true
-   },
-   "oknoOd": "2026-12-28T01:48:00.000Z",
-   "oknoDo": "2026-12-28T05:48:00.000Z",
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 27 letů. Stupeň přistane na plovoucí plošině na moři."
-  },
-  {
    "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
    "raketa": "Vega-C",
    "raketaCele": "Vega-C",
@@ -147,6 +104,32 @@
    "kIss": false
   },
   {
+   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "USSF-494",
+   "cas": "2026-12-30T01:20:00.000Z",
+   "presnost": "minuta",
+   "stav": "potvrzeno",
+   "misto": "Vandenberg, USA",
+   "rampa": "Space Launch Complex 4E",
+   "poskytovatel": "SpaceX",
+   "typMise": "vojenská nebo tajná mise",
+   "draha": "nízká oběžná dráha",
+   "popis": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+   "prenos": {
+    "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+    "nazev": "USSF-494 Mission",
+    "vydavatel": "SpaceX",
+    "oficialni": true
+   },
+   "oknoOd": "2026-12-30T01:20:00.000Z",
+   "oknoDo": "2026-12-30T05:20:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
+   "prvniStupen": "Tento první stupeň už má za sebou 27 letů. Stupeň přistane na plovoucí plošině na moři."
+  },
+  {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
@@ -163,7 +146,7 @@
    "prenos": {
     "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
     "nazev": "Starlink Mission",
-    "vydavatel": "X",
+    "vydavatel": "SpaceX",
     "oficialni": true
    },
    "oknoOd": "2026-12-30T18:21:00.000Z",
@@ -594,6 +577,25 @@
    "typMise": "vojenská nebo tajná mise",
    "draha": "polární dráha",
    "popis": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
+   "oknoOd": "2027-02-28T00:00:00.000Z",
+   "oknoDo": "2027-02-28T00:00:00.000Z",
+   "sPosadkou": false,
+   "kIss": false
+  },
+  {
+   "id": "8d066e3a-ed12-4997-a5f4-3bc13cf5c8a2",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "SICRAL 3A",
+   "cas": "2027-02-28T00:00:00.000Z",
+   "presnost": "mesic",
+   "stav": "planovano",
+   "misto": "Cape Canaveral, USA",
+   "rampa": "Unknown Pad",
+   "poskytovatel": "SpaceX",
+   "typMise": "komunikační družice",
+   "draha": "přechodová dráha ke geostacionární",
+   "popis": "SICRAL 3A and 3B are next generation communication satellites for the Italian Ministry of Defence, providing UHF and SHF communications services in replacement of SICRAL 2 and adding Ka-band capacities. One of the satellites will provide UHF and SHF band communications, while the other carries a Ka-band payload. These 2 geostationary satellites will provide confidential strategic and tactical communications, to support defense missions both in Italy and abroad, as well as supporting security, public rescue and civil protection services. The new SICRAL 3 system is designed to meet Italian defense communications and interoperability requirements.",
    "oknoOd": "2027-02-28T00:00:00.000Z",
    "oknoDo": "2027-02-28T00:00:00.000Z",
    "sPosadkou": false,
