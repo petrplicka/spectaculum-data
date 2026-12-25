@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-24T23:02:54.681057Z",
+ "stazeno": "2026-12-25T15:48:50.330498Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -34,6 +34,12 @@
    "typMise": "komunikační družice",
    "draha": "nízká oběžná dráha",
    "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "prenos": {
+    "url": "https://x.com/i/broadcasts/2LPEklXbaRzaPX",
+    "nazev": "Starlink Mission",
+    "vydavatel": "SpaceX",
+    "oficialni": true
+   },
    "oknoOd": "2026-12-26T19:18:00.000Z",
    "oknoDo": "2026-12-26T23:18:00.000Z",
    "sPosadkou": false,
@@ -127,7 +133,7 @@
    "oknoDo": "2026-12-30T05:20:00.000Z",
    "sPosadkou": false,
    "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 27 letů. Stupeň přistane na plovoucí plošině na moři."
+   "prvniStupen": "Tento první stupeň už má za sebou 15 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "82949491-5117-4e7c-8d48-10304d2868ca",
@@ -172,7 +178,7 @@
    "oknoDo": "2027-01-02T21:38:00.000Z",
    "sPosadkou": false,
    "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 15 letů. Stupeň přistane na plovoucí plošině na moři."
+   "prvniStupen": "Tento první stupeň už má za sebou 27 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
