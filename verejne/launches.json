@@ -1,33 +1,8 @@
 {
  "verze": 1,
- "stazeno": "2026-12-27T16:59:50.403892Z",
+ "stazeno": "2026-12-28T19:12:45.258791Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
-  {
-   "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-   "raketa": "Vega-C",
-   "raketaCele": "Vega-C",
-   "mise": "IRIDE 1",
-   "cas": "2026-12-28T09:44:25.000Z",
-   "presnost": "sekunda",
-   "stav": "potvrzeno",
-   "misto": "Kourou, Francouzská Guyana",
-   "rampa": "Ariane Launch Area 1 (ELV)",
-   "poskytovatel": "Avio S.p.A",
-   "typMise": "pozorování Země",
-   "draha": "nízká oběžná dráha",
-   "popis": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-   "prenos": {
-    "url": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
-    "nazev": "IRIDE satellite launch on Vega-C (Official broadcast)",
-    "vydavatel": "European Space Agency, ESA",
-    "oficialni": true
-   },
-   "oknoOd": "2026-12-28T09:44:25.000Z",
-   "oknoDo": "2026-12-28T09:44:25.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "raketa": "Falcon 9",
@@ -469,25 +444,6 @@
    "kIss": false
   },
   {
-   "id": "526b4a0f-f0c9-4a20-9066-e9fc8c79307b",
-   "raketa": "Ariane 62",
-   "raketaCele": "Ariane 62 Block 2",
-   "mise": "PLATO",
-   "cas": "2027-03-31T00:00:00.000Z",
-   "presnost": "mesic",
-   "stav": "planovano",
-   "misto": "Kourou, Francouzská Guyana",
-   "rampa": "Ariane Launch Area 4",
-   "poskytovatel": "Arianespace",
-   "typMise": "astrofyzika",
-   "draha": "Lagrangeův bod L2",
-   "popis": "Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover exomoons and rings around them, as well as characterise planets' host stars by studying tiny light variations in the starlight it receives.",
-   "oknoOd": "2027-03-31T00:00:00.000Z",
-   "oknoDo": "2027-03-31T00:00:00.000Z",
-   "sPosadkou": false,
-   "kIss": false
-  },
-  {
    "id": "a5556e79-a01f-48c6-b822-69bbadb4460d",
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
@@ -601,6 +557,46 @@
    "oknoDo": "2027-03-31T00:00:00.000Z",
    "sPosadkou": false,
    "kIss": false
+  },
+  {
+   "id": "11b218b1-5e40-4b9d-854e-50320299239d",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "BlueBird 14-16 (Block 2 #9-11)",
+   "cas": "2027-03-31T00:00:00.000Z",
+   "presnost": "ctvrtleti",
+   "stav": "planovano",
+   "misto": "Cape Canaveral, USA",
+   "rampa": "Space Launch Complex 40",
+   "poskytovatel": "SpaceX",
+   "typMise": "komunikační družice",
+   "draha": "nízká oběžná dráha",
+   "popis": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
+   "oknoOd": "2027-03-31T00:00:00.000Z",
+   "oknoDo": "2027-03-31T00:00:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
+   "prvniStupen": "První stupeň přistane na plovoucí plošině na moři."
+  },
+  {
+   "id": "e61d353c-db55-4a57-8184-0fab187231e6",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "Globalstar 2-R Mission 2 (x 9)",
+   "cas": "2027-03-31T00:00:00.000Z",
+   "presnost": "ctvrtleti",
+   "stav": "planovano",
+   "misto": "Cape Canaveral, USA",
+   "rampa": "Space Launch Complex 40",
+   "poskytovatel": "SpaceX",
+   "typMise": "komunikační družice",
+   "draha": "nízká oběžná dráha",
+   "popis": "The Globalstar global mobile communications network offers global, digital real time voice, data and fax services via its Low Earth Orbit satellite constellation. The constellation operates in a 1410 km orbit inclined at 52 degrees.\r\n\r\nIn early 2022, Globalstar contracted with MDA for the construction of 17 new 2nd generation refresh satellites to replenish the existing constellation. Rocket Lab is sub-contracted to build the satellites' buses and the launch dispensers.",
+   "oknoOd": "2027-03-31T00:00:00.000Z",
+   "oknoDo": "2027-03-31T00:00:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
+   "prvniStupen": "První stupeň přistane na plovoucí plošině na moři."
   }
  ]
 }
