@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-29T12:44:25.827251Z",
+ "stazeno": "2026-12-29T21:18:15.807888Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -75,6 +75,32 @@
    "kIss": false
   },
   {
+   "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "NROL-159",
+   "cas": "2027-01-12T18:20:00.000Z",
+   "presnost": "minuta",
+   "stav": "potvrzeno",
+   "misto": "Vandenberg, USA",
+   "rampa": "Space Launch Complex 4E",
+   "poskytovatel": "SpaceX",
+   "typMise": "vojenská nebo tajná mise",
+   "draha": "nízká oběžná dráha",
+   "popis": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+   "prenos": {
+    "url": "https://x.com/i/broadcasts/2LPVyKPjVJqlvv",
+    "nazev": "NROL-159 Mission",
+    "vydavatel": "SpaceX",
+    "oficialni": true
+   },
+   "oknoOd": "2027-01-12T18:20:00.000Z",
+   "oknoDo": "2027-01-12T18:50:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
+   "prvniStupen": "Tento první stupeň už má za sebou 21 letů. Stupeň se vrátí a přistane nedaleko místa startu."
+  },
+  {
    "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
    "raketa": "Dlouhý pochod 12",
    "raketaCele": "Dlouhý pochod 12",
@@ -100,7 +126,7 @@
    "mise": "Starliner-1",
    "cas": "2027-01-19T19:35:00.000Z",
    "presnost": "minuta",
-   "stav": "upresnuje",
+   "stav": "potvrzeno",
    "misto": "Cape Canaveral, USA",
    "rampa": "Space Launch Complex 41",
    "poskytovatel": "United Launch Alliance",
@@ -572,26 +598,6 @@
    "typMise": "komunikační družice",
    "draha": "nízká oběžná dráha",
    "popis": "AST SpaceMobile’s Block 2 BlueBird satellites are designed to deliver up to 10 times the bandwidth capacity of the BlueBird Block 1 satellites, required to achieve 24/7 continuous cellular broadband service coverage in the United States, with beams designed to support a capacity of up to 40 MHz, enabling peak data transmission speeds up to 120 Mbps, supporting voice, full data and video applications. The Block 2 BlueBirds, featuring as large as 2400 square foot communications arrays, will be the largest satellites ever commercially deployed in Low Earth orbit once launched.\r\n\r\nThis launch will feature 3 satellites.",
-   "oknoOd": "2027-03-31T00:00:00.000Z",
-   "oknoDo": "2027-03-31T00:00:00.000Z",
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "První stupeň přistane na plovoucí plošině na moři."
-  },
-  {
-   "id": "e61d353c-db55-4a57-8184-0fab187231e6",
-   "raketa": "Falcon 9",
-   "raketaCele": "Falcon 9 Block 5",
-   "mise": "Globalstar 2-R Mission 2 (x 9)",
-   "cas": "2027-03-31T00:00:00.000Z",
-   "presnost": "ctvrtleti",
-   "stav": "planovano",
-   "misto": "Cape Canaveral, USA",
-   "rampa": "Space Launch Complex 40",
-   "poskytovatel": "SpaceX",
-   "typMise": "komunikační družice",
-   "draha": "nízká oběžná dráha",
-   "popis": "The Globalstar global mobile communications network offers global, digital real time voice, data and fax services via its Low Earth Orbit satellite constellation. The constellation operates in a 1410 km orbit inclined at 52 degrees.\r\n\r\nIn early 2022, Globalstar contracted with MDA for the construction of 17 new 2nd generation refresh satellites to replenish the existing constellation. Rocket Lab is sub-contracted to build the satellites' buses and the launch dispensers.",
    "oknoOd": "2027-03-31T00:00:00.000Z",
    "oknoDo": "2027-03-31T00:00:00.000Z",
    "sPosadkou": false,
