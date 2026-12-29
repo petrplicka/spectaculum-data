@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-28T19:12:45.258791Z",
+ "stazeno": "2026-12-29T12:44:25.827251Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -8,8 +8,8 @@
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
    "mise": "USSF-494",
-   "cas": "2026-12-30T01:20:00.000Z",
-   "presnost": "minuta",
+   "cas": "2026-12-30T01:28:11.000Z",
+   "presnost": "sekunda",
    "stav": "potvrzeno",
    "misto": "Vandenberg, USA",
    "rampa": "Space Launch Complex 4E",
