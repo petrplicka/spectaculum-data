@@ -1,34 +1,8 @@
 {
  "verze": 1,
- "stazeno": "2026-12-29T21:18:15.807888Z",
+ "stazeno": "2026-12-30T02:46:41.109004Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
-  {
-   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-   "raketa": "Falcon 9",
-   "raketaCele": "Falcon 9 Block 5",
-   "mise": "USSF-494",
-   "cas": "2026-12-30T01:28:11.000Z",
-   "presnost": "sekunda",
-   "stav": "potvrzeno",
-   "misto": "Vandenberg, USA",
-   "rampa": "Space Launch Complex 4E",
-   "poskytovatel": "SpaceX",
-   "typMise": "vojenská nebo tajná mise",
-   "draha": "nízká oběžná dráha",
-   "popis": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
-   "prenos": {
-    "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
-    "nazev": "USSF-494 Mission",
-    "vydavatel": "SpaceX",
-    "oficialni": true
-   },
-   "oknoOd": "2026-12-30T01:20:00.000Z",
-   "oknoDo": "2026-12-30T05:20:00.000Z",
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 15 letů. Stupeň přistane na plovoucí plošině na moři."
-  },
   {
    "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
    "raketa": "Falcon 9",
@@ -54,6 +28,32 @@
    "sPosadkou": false,
    "kIss": false,
    "prvniStupen": "Tento první stupeň už má za sebou 27 letů. Stupeň přistane na plovoucí plošině na moři."
+  },
+  {
+   "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "USSF-494",
+   "cas": "2027-01-04T00:11:00.000Z",
+   "presnost": "minuta",
+   "stav": "potvrzeno",
+   "misto": "Vandenberg, USA",
+   "rampa": "Space Launch Complex 4E",
+   "poskytovatel": "SpaceX",
+   "typMise": "vojenská nebo tajná mise",
+   "draha": "nízká oběžná dráha",
+   "popis": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+   "prenos": {
+    "url": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+    "nazev": "USSF-494 Mission",
+    "vydavatel": "SpaceX",
+    "oficialni": true
+   },
+   "oknoOd": "2027-01-04T00:11:00.000Z",
+   "oknoDo": "2027-01-04T04:11:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
+   "prvniStupen": "Tento první stupeň už má za sebou 15 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
