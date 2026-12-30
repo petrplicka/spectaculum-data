@@ -1,34 +1,8 @@
 {
  "verze": 1,
- "stazeno": "2026-12-30T02:46:41.109004Z",
+ "stazeno": "2026-12-30T11:58:24.996528Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
-  {
-   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
-   "raketa": "Falcon 9",
-   "raketaCele": "Falcon 9 Block 5",
-   "mise": "Starlink Group 15-19",
-   "cas": "2027-01-02T17:38:00.000Z",
-   "presnost": "minuta",
-   "stav": "potvrzeno",
-   "misto": "Vandenberg, USA",
-   "rampa": "Space Launch Complex 4E",
-   "poskytovatel": "SpaceX",
-   "typMise": "komunikační družice",
-   "draha": "nízká oběžná dráha",
-   "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-   "prenos": {
-    "url": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
-    "nazev": "Starlink Mission",
-    "vydavatel": "SpaceX",
-    "oficialni": true
-   },
-   "oknoOd": "2027-01-02T17:38:00.000Z",
-   "oknoDo": "2027-01-02T21:38:00.000Z",
-   "sPosadkou": false,
-   "kIss": false,
-   "prvniStupen": "Tento první stupeň už má za sebou 27 letů. Stupeň přistane na plovoucí plošině na moři."
-  },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
    "raketa": "Falcon 9",
@@ -258,6 +232,26 @@
    "sPosadkou": false,
    "kIss": false,
    "prvniStupen": "První stupeň se vrátí a přistane nedaleko místa startu."
+  },
+  {
+   "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
+   "raketa": "Falcon 9",
+   "raketaCele": "Falcon 9 Block 5",
+   "mise": "Starlink Group 15-19",
+   "cas": "2027-01-31T00:00:00.000Z",
+   "presnost": "mesic",
+   "stav": "planovano",
+   "misto": "Vandenberg, USA",
+   "rampa": "Space Launch Complex 4E",
+   "poskytovatel": "SpaceX",
+   "typMise": "komunikační družice",
+   "draha": "nízká oběžná dráha",
+   "popis": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+   "oknoOd": "2027-01-31T00:00:00.000Z",
+   "oknoDo": "2027-01-31T00:00:00.000Z",
+   "sPosadkou": false,
+   "kIss": false,
+   "prvniStupen": "Tento první stupeň už má za sebou 27 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "e59ff9a4-f72f-4841-8546-3c94346ecdba",
