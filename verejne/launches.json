@@ -1,6 +1,6 @@
 {
  "verze": 1,
- "stazeno": "2026-12-31T01:07:27.167167Z",
+ "stazeno": "2026-12-31T17:57:31.560552Z",
  "zdroj": "Launch Library 2, The Space Devs (thespacedevs.com)",
  "starty": [
   {
@@ -8,20 +8,26 @@
    "raketa": "Falcon 9",
    "raketaCele": "Falcon 9 Block 5",
    "mise": "Amazon Leo (LF-05)",
-   "cas": "2027-01-07T23:49:00.000Z",
+   "cas": "2027-01-07T23:59:00.000Z",
    "presnost": "minuta",
-   "stav": "upresnuje",
+   "stav": "potvrzeno",
    "misto": "Cape Canaveral, USA",
    "rampa": "Space Launch Complex 40",
    "poskytovatel": "SpaceX",
    "typMise": "komunikační družice",
    "draha": "nízká oběžná dráha",
-   "popis": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
-   "oknoOd": "2027-01-07T23:49:00.000Z",
-   "oknoDo": "2027-01-08T03:06:00.000Z",
+   "popis": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
+   "prenos": {
+    "url": "https://x.com/i/broadcasts/2ReNZvEprgWVBZ",
+    "nazev": "LF-05 Mission",
+    "vydavatel": "SpaceX",
+    "oficialni": true
+   },
+   "oknoOd": "2027-01-07T23:59:00.000Z",
+   "oknoDo": "2027-01-08T04:10:00.000Z",
    "sPosadkou": false,
    "kIss": false,
-   "prvniStupen": "První stupeň přistane na plovoucí plošině na moři."
+   "prvniStupen": "Tento první stupeň už má za sebou 30 letů. Stupeň přistane na plovoucí plošině na moři."
   },
   {
    "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
